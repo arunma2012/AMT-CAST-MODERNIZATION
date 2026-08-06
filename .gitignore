@@ -1,0 +1,5 @@
+﻿# Never commit real credentials
+inputs.json
+*.env
+.env.*
+mcp.json
